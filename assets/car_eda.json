@@ -1,0 +1,382 @@
+{
+  "source": "https://raw.githubusercontent.com/Murcha1990/MLDS_ML_2022/main/Hometasks/HT1/cars_train.csv",
+  "count": 6014,
+  "median_price": 409999.0,
+  "min_year": 1983,
+  "max_year": 2020,
+  "histograms": {
+    "under_2m": [
+      {
+        "lower": 0,
+        "upper": 100000,
+        "count": 270
+      },
+      {
+        "lower": 100000,
+        "upper": 200000,
+        "count": 746
+      },
+      {
+        "lower": 200000,
+        "upper": 300000,
+        "count": 932
+      },
+      {
+        "lower": 300000,
+        "upper": 400000,
+        "count": 902
+      },
+      {
+        "lower": 400000,
+        "upper": 500000,
+        "count": 727
+      },
+      {
+        "lower": 500000,
+        "upper": 600000,
+        "count": 661
+      },
+      {
+        "lower": 600000,
+        "upper": 700000,
+        "count": 545
+      },
+      {
+        "lower": 700000,
+        "upper": 800000,
+        "count": 371
+      },
+      {
+        "lower": 800000,
+        "upper": 900000,
+        "count": 231
+      },
+      {
+        "lower": 900000,
+        "upper": 1000000,
+        "count": 172
+      },
+      {
+        "lower": 1000000,
+        "upper": 1100000,
+        "count": 84
+      },
+      {
+        "lower": 1100000,
+        "upper": 1200000,
+        "count": 54
+      },
+      {
+        "lower": 1200000,
+        "upper": 1300000,
+        "count": 50
+      },
+      {
+        "lower": 1300000,
+        "upper": 1400000,
+        "count": 30
+      },
+      {
+        "lower": 1400000,
+        "upper": 1500000,
+        "count": 19
+      },
+      {
+        "lower": 1500000,
+        "upper": 1600000,
+        "count": 32
+      },
+      {
+        "lower": 1600000,
+        "upper": 1700000,
+        "count": 26
+      },
+      {
+        "lower": 1700000,
+        "upper": 1800000,
+        "count": 20
+      },
+      {
+        "lower": 1800000,
+        "upper": 1900000,
+        "count": 19
+      },
+      {
+        "lower": 1900000,
+        "upper": 2000000,
+        "count": 24
+      }
+    ],
+    "full": [
+      {
+        "lower": 0,
+        "upper": 500000,
+        "count": 3577
+      },
+      {
+        "lower": 500000,
+        "upper": 1000000,
+        "count": 1980
+      },
+      {
+        "lower": 1000000,
+        "upper": 1500000,
+        "count": 237
+      },
+      {
+        "lower": 1500000,
+        "upper": 2000000,
+        "count": 112
+      },
+      {
+        "lower": 2000000,
+        "upper": 2500000,
+        "count": 29
+      },
+      {
+        "lower": 2500000,
+        "upper": 3000000,
+        "count": 28
+      },
+      {
+        "lower": 3000000,
+        "upper": 3500000,
+        "count": 18
+      },
+      {
+        "lower": 3500000,
+        "upper": 4000000,
+        "count": 8
+      },
+      {
+        "lower": 4000000,
+        "upper": 4500000,
+        "count": 3
+      },
+      {
+        "lower": 4500000,
+        "upper": 5000000,
+        "count": 3
+      },
+      {
+        "lower": 5000000,
+        "upper": 5500000,
+        "count": 4
+      },
+      {
+        "lower": 5500000,
+        "upper": 6000000,
+        "count": 8
+      },
+      {
+        "lower": 6000000,
+        "upper": 6500000,
+        "count": 4
+      },
+      {
+        "lower": 6500000,
+        "upper": 7000000,
+        "count": 1
+      },
+      {
+        "lower": 7000000,
+        "upper": 7500000,
+        "count": 1
+      },
+      {
+        "lower": 7500000,
+        "upper": 8000000,
+        "count": 0
+      },
+      {
+        "lower": 8000000,
+        "upper": 8500000,
+        "count": 0
+      },
+      {
+        "lower": 8500000,
+        "upper": 9000000,
+        "count": 0
+      },
+      {
+        "lower": 9000000,
+        "upper": 9500000,
+        "count": 0
+      },
+      {
+        "lower": 9500000,
+        "upper": 10000000,
+        "count": 1
+      }
+    ]
+  },
+  "year": [
+    {
+      "year": 1983,
+      "median_price": 300000.0,
+      "count": 1
+    },
+    {
+      "year": 1991,
+      "median_price": 55000.0,
+      "count": 1
+    },
+    {
+      "year": 1994,
+      "median_price": 99000.0,
+      "count": 3
+    },
+    {
+      "year": 1995,
+      "median_price": 160000.0,
+      "count": 1
+    },
+    {
+      "year": 1996,
+      "median_price": 42000.0,
+      "count": 3
+    },
+    {
+      "year": 1997,
+      "median_price": 58500.0,
+      "count": 10
+    },
+    {
+      "year": 1998,
+      "median_price": 58000.0,
+      "count": 9
+    },
+    {
+      "year": 1999,
+      "median_price": 70000.0,
+      "count": 12
+    },
+    {
+      "year": 2000,
+      "median_price": 86000.0,
+      "count": 19
+    },
+    {
+      "year": 2001,
+      "median_price": 45000.0,
+      "count": 7
+    },
+    {
+      "year": 2002,
+      "median_price": 78000.0,
+      "count": 22
+    },
+    {
+      "year": 2003,
+      "median_price": 70000.0,
+      "count": 39
+    },
+    {
+      "year": 2004,
+      "median_price": 85000.0,
+      "count": 49
+    },
+    {
+      "year": 2005,
+      "median_price": 102500.0,
+      "count": 82
+    },
+    {
+      "year": 2006,
+      "median_price": 135000.0,
+      "count": 102
+    },
+    {
+      "year": 2007,
+      "median_price": 150000.0,
+      "count": 159
+    },
+    {
+      "year": 2008,
+      "median_price": 175000.0,
+      "count": 182
+    },
+    {
+      "year": 2009,
+      "median_price": 180000.0,
+      "count": 203
+    },
+    {
+      "year": 2010,
+      "median_price": 225000.0,
+      "count": 329
+    },
+    {
+      "year": 2011,
+      "median_price": 254999.0,
+      "count": 469
+    },
+    {
+      "year": 2012,
+      "median_price": 310000.0,
+      "count": 524
+    },
+    {
+      "year": 2013,
+      "median_price": 397000.0,
+      "count": 488
+    },
+    {
+      "year": 2014,
+      "median_price": 455999.0,
+      "count": 503
+    },
+    {
+      "year": 2015,
+      "median_price": 525000.0,
+      "count": 585
+    },
+    {
+      "year": 2016,
+      "median_price": 550000.0,
+      "count": 615
+    },
+    {
+      "year": 2017,
+      "median_price": 625000.0,
+      "count": 696
+    },
+    {
+      "year": 2018,
+      "median_price": 700000.0,
+      "count": 536
+    },
+    {
+      "year": 2019,
+      "median_price": 694500.0,
+      "count": 306
+    },
+    {
+      "year": 2020,
+      "median_price": 580000.0,
+      "count": 59
+    }
+  ],
+  "fuel": [
+    {
+      "fuel": "CNG",
+      "median_price": 310000.0,
+      "count": 51
+    },
+    {
+      "fuel": "Diesel",
+      "median_price": 520000.0,
+      "count": 3269
+    },
+    {
+      "fuel": "LPG",
+      "median_price": 195500.0,
+      "count": 34
+    },
+    {
+      "fuel": "Petrol",
+      "median_price": 310000.0,
+      "count": 2660
+    }
+  ]
+}
